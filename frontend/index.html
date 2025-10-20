@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turjoy's AI-Driven Content Generation Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <script src="env.js"></script>
+  <script defer src="app.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Turjoy's AI-Driven Content Generation Platform</h1>
+      <p>Create professional content in seconds. Powered by AI.</p>
+    </header>
+
+    <main class="layout">
+      <section class="controls">
+        <h2>Content Parameters</h2>
+        <label>
+          Topic / Keywords
+          <input id="topic" type="text" placeholder="e.g., Sustainable fashion trends 2025" />
+        </label>
+
+        <label>
+          Content Type
+          <select id="contentType">
+            <option>Blog Post</option>
+            <option>Email</option>
+            <option>Social Media Post</option>
+            <option>Product Description</option>
+            <option>Press Release</option>
+            <option>Landing Page Copy</option>
+            <option>Ad Copy</option>
+          </select>
+        </label>
+
+        <label>
+          Tone / Style
+          <select id="tone">
+            <option>Professional</option>
+            <option>Casual</option>
+            <option>Persuasive</option>
+            <option>Friendly</option>
+            <option>Bold</option>
+            <option>Inspirational</option>
+          </select>
+        </label>
+
+        <label>
+          Word Count
+          <select id="wordCount">
+            <option value="500">500</option>
+            <option value="800">800</option>
+            <option value="1000">1000</option>
+            <option value="1500">1500</option>
+          </select>
+        </label>
+
+        <button id="generateBtn">Generate Content</button>
+      </section>
+
+      <section class="output">
+        <div class="output-header">
+          <h2>Generated Content</h2>
+          <div class="actions">
+            <button id="downloadTxt">Download .txt</button>
+            <button id="downloadPdf">Download .pdf</button>
+          </div>
+        </div>
+        <textarea id="result" placeholder="Your generated content will appear here..."></textarea>
+      </section>
+    </main>
+
+    <footer>
+      <span>Built with FastAPI + Gemini</span>
+    </footer>
+  </div>
+</body>
+</html>
+
+
