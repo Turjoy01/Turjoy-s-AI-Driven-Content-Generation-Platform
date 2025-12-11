@@ -11,7 +11,7 @@ from dotenv import load_dotenv
 
 
 # Fallback key provided by user (used only if GEMINI_API_KEY is not set in env)
-DEFAULT_GEMINI_API_KEY = "AIzaSyBVSuQ9BcPSLVyYxQikAp5FihskXYfyHHc"
+DEFAULT_GEMINI_API_KEY = ""
 
 
 class GenerateRequest(BaseModel):
@@ -110,5 +110,6 @@ if __name__ == "__main__":
 static_dir = os.getenv("STATIC_DIR", os.path.join(os.path.dirname(__file__), "static"))
 if os.path.isdir(static_dir):
     app.mount("/", StaticFiles(directory=static_dir, html=True), name="static")
+
 
 
